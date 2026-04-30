@@ -1,0 +1,2044 @@
+{
+  "phonepe_main": [
+    {
+      "Date": "2026-04-01",
+      "Status": "Matched",
+      "PayU_Count": 131565,
+      "PayU_Amount": 61288272.63999864,
+      "Partner_Count": 131565,
+      "Partner_Amount": 61288272.6399983,
+      "Difference": 3.3527612686157227e-7
+    },
+    {
+      "Date": "2026-04-01",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-01",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 60,
+      "PayU_Amount": 851683.3,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-01",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-01",
+      "Status": "Manual Refund",
+      "PayU_Count": 278,
+      "PayU_Amount": 553154.5000000002,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-01",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-01",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 95,
+      "PayU_Amount": 3192149.04,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 3192149.04
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Matched",
+      "PayU_Count": 130531,
+      "PayU_Amount": 58952642.25999914,
+      "Partner_Count": 130531,
+      "Partner_Amount": 58952642.259998545,
+      "Difference": 5.960464477539062e-7
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 1,
+      "PayU_Amount": 0.07,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Manual Refund",
+      "PayU_Count": 196,
+      "PayU_Amount": 89657.96,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 127,
+      "PayU_Amount": 4802562.95,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 4802562.95
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Matched",
+      "PayU_Count": 531641,
+      "PayU_Amount": 237519814.1500837,
+      "Partner_Count": 531641,
+      "Partner_Amount": 237519814.15008408,
+      "Difference": -3.8743019104003906e-7
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 3,
+      "PayU_Amount": 8006,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Manual Refund",
+      "PayU_Count": 611,
+      "PayU_Amount": 269480.58999999973,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 509,
+      "PayU_Amount": 20056115.12,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 20056115.12
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Matched",
+      "PayU_Count": 120786,
+      "PayU_Amount": 58702747.4299991,
+      "Partner_Count": 120786,
+      "Partner_Amount": 58702747.429997124,
+      "Difference": 0.0000019744038581848145
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 168,
+      "PayU_Amount": 75143.60999999997,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Manual Refund",
+      "PayU_Count": 687,
+      "PayU_Amount": 364073.58000000013,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 146,
+      "PayU_Amount": 6006258,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 6006258
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Matched",
+      "PayU_Count": 118895,
+      "PayU_Amount": 60242776.679999016,
+      "Partner_Count": 118895,
+      "Partner_Amount": 60242776.67999865,
+      "Difference": 3.650784492492676e-7
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 167,
+      "PayU_Amount": 235048.91,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Manual Refund",
+      "PayU_Count": 363,
+      "PayU_Amount": 184144.78999999986,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 146,
+      "PayU_Amount": 5058433,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 5058433
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Matched",
+      "PayU_Count": 119172,
+      "PayU_Amount": 59715869.02999918,
+      "Partner_Count": 119172,
+      "Partner_Amount": 59715869.02999859,
+      "Difference": 5.885958671569824e-7
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 128,
+      "PayU_Amount": 16492.809999999998,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Manual Refund",
+      "PayU_Count": 339,
+      "PayU_Amount": 206352.9500000001,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 88,
+      "PayU_Amount": 3550198,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 3550198
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Matched",
+      "PayU_Count": 119817,
+      "PayU_Amount": 59714789.189999156,
+      "Partner_Count": 119817,
+      "Partner_Amount": 59714789.18999823,
+      "Difference": 9.238719940185547e-7
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 62,
+      "PayU_Amount": 32029.460000000006,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Manual Refund",
+      "PayU_Count": 298,
+      "PayU_Amount": 147826.11999999988,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 75,
+      "PayU_Amount": 3683865,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 3683865
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Matched",
+      "PayU_Count": 354743,
+      "PayU_Amount": 179006824.6500478,
+      "Partner_Count": 354743,
+      "Partner_Amount": 179006824.65004215,
+      "Difference": 0.000005662441253662109
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 168,
+      "PayU_Amount": 243005.15000000002,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Manual Refund",
+      "PayU_Count": 553,
+      "PayU_Amount": 223192.7799999998,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 169,
+      "PayU_Amount": 7423864.95,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 7423864.95
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Matched",
+      "PayU_Count": 117366,
+      "PayU_Amount": 58317652.45999907,
+      "Partner_Count": 117366,
+      "Partner_Amount": 58317652.459997915,
+      "Difference": 0.0000011548399925231934
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Manual Payment Posting",
+      "PayU_Count": 183,
+      "PayU_Amount": 15040.380000000008,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Manual Refund",
+      "PayU_Count": 483,
+      "PayU_Amount": 219168.06000000014,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Rejected Reversal",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Closed - Top Up",
+      "PayU_Count": 68,
+      "PayU_Amount": 2858010,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": 2858010
+    }
+  ],
+  "bharatpe_general": [
+    {
+      "Date": "2026-04-06",
+      "Status": "Matched",
+      "PayU_Count": 301066,
+      "PayU_Amount": 144733156.22000065,
+      "Partner_Count": 301066,
+      "Partner_Amount": 144733156.22000048,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Foreclosure",
+      "PayU_Count": 325,
+      "PayU_Amount": 5817019,
+      "Partner_Count": 325,
+      "Partner_Amount": 5817019,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Manual Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Manual Refund",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Loan Cancelled",
+      "PayU_Count": 1,
+      "PayU_Amount": 29859,
+      "Partner_Count": 1,
+      "Partner_Amount": 30055,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Excess Entry",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Matched",
+      "PayU_Count": 74794,
+      "PayU_Amount": 35785082.540000014,
+      "Partner_Count": 74794,
+      "Partner_Amount": 35785082.540000014,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Foreclosure",
+      "PayU_Count": 57,
+      "PayU_Amount": 1076854,
+      "Partner_Count": 57,
+      "Partner_Amount": 1076854,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Manual Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Manual Refund",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Loan Cancelled",
+      "PayU_Count": 1,
+      "PayU_Amount": 190000,
+      "Partner_Count": 1,
+      "Partner_Amount": 190000,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Excess Entry",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Matched",
+      "PayU_Count": 75103,
+      "PayU_Amount": 35420350.35999998,
+      "Partner_Count": 75103,
+      "Partner_Amount": 35420350.36000004,
+      "Difference": 5.960464477539063e-8
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Foreclosure",
+      "PayU_Count": 82,
+      "PayU_Amount": 1675046,
+      "Partner_Count": 82,
+      "Partner_Amount": 1675046,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Manual Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Manual Refund",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 1,
+      "Partner_Amount": 203,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Loan Cancelled",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Excess Entry",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Matched",
+      "PayU_Count": 74914,
+      "PayU_Amount": 35762428.199999996,
+      "Partner_Count": 74914,
+      "Partner_Amount": 35762428.20000004,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Foreclosure",
+      "PayU_Count": 89,
+      "PayU_Amount": 1786305,
+      "Partner_Count": 89,
+      "Partner_Amount": 1786305,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Manual Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Manual Refund",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 1,
+      "Partner_Amount": 203,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Loan Cancelled",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Excess Entry",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Matched",
+      "PayU_Count": 74917,
+      "PayU_Amount": 35864089.950000025,
+      "Partner_Count": 74917,
+      "Partner_Amount": 35864089.95000001,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Foreclosure",
+      "PayU_Count": 86,
+      "PayU_Amount": 1855926,
+      "Partner_Count": 86,
+      "Partner_Amount": 1855926,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Manual Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Manual Refund",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 2,
+      "Partner_Amount": 3958,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Loan Cancelled",
+      "PayU_Count": 1,
+      "PayU_Amount": 29959,
+      "Partner_Count": 1,
+      "Partner_Amount": 30085,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Excess Entry",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Matched",
+      "PayU_Count": 223628,
+      "PayU_Amount": 107150820.21000004,
+      "Partner_Count": 223628,
+      "Partner_Amount": 107150820.21000008,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 2,
+      "Partner_Amount": 22565,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Foreclosure",
+      "PayU_Count": 231,
+      "PayU_Amount": 4348048,
+      "Partner_Count": 231,
+      "Partner_Amount": 4348048,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Manual Foreclosure",
+      "PayU_Count": 1,
+      "PayU_Amount": 49681,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Manual Refund",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Loan Cancelled",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Excess Entry",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Matched",
+      "PayU_Count": 74038,
+      "PayU_Amount": 35305574.69,
+      "Partner_Count": 74038,
+      "Partner_Amount": 35305574.68999999,
+      "Difference": 0
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Foreclosure",
+      "PayU_Count": 42,
+      "PayU_Amount": 407096,
+      "Partner_Count": 42,
+      "Partner_Amount": 407096,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Manual Foreclosure",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Manual Refund",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Loan Cancelled",
+      "PayU_Count": 1,
+      "PayU_Amount": 29804,
+      "Partner_Count": 1,
+      "Partner_Amount": 30056,
+      "Difference": null
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Excess Entry",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "Difference": null
+    }
+  ],
+  "bharatpe_cashfree": [
+    {
+      "Date": "2026-04-06",
+      "Status": "Matched",
+      "Partner_Count": 197106,
+      "Partner_Amount": 103188928.36,
+      "BharatPe_Count": 197106,
+      "BharatPe_Amount": 103188928.36000001
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Payment Reverse Credit",
+      "Partner_Count": 8,
+      "Partner_Amount": 2835,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Payment Reverse Debit",
+      "Partner_Count": 8,
+      "Partner_Amount": 2835,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Matched",
+      "Partner_Count": 132145,
+      "Partner_Amount": 68397356.04999998,
+      "BharatPe_Count": 132145,
+      "BharatPe_Amount": 68397356.04999998
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Payment Reverse Credit",
+      "Partner_Count": 5,
+      "Partner_Amount": 2474,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Payment Reverse Debit",
+      "Partner_Count": 5,
+      "Partner_Amount": 2474,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Matched",
+      "Partner_Count": 65920,
+      "Partner_Amount": 34194296.739999995,
+      "BharatPe_Count": 65920,
+      "BharatPe_Amount": 34194296.74
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Payment Reverse Credit",
+      "Partner_Count": 5,
+      "Partner_Amount": 2034,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Payment Reverse Debit",
+      "Partner_Count": 5,
+      "Partner_Amount": 2034,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Matched",
+      "Partner_Count": 66014,
+      "Partner_Amount": 34609154.39,
+      "BharatPe_Count": 66014,
+      "BharatPe_Amount": 34609154.39
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Payment Reverse Credit",
+      "Partner_Count": 2,
+      "Partner_Amount": 362,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Payment Reverse Debit",
+      "Partner_Count": 2,
+      "Partner_Amount": 362,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Matched",
+      "Partner_Count": 65888,
+      "Partner_Amount": 34591257.6,
+      "BharatPe_Count": 65888,
+      "BharatPe_Amount": 34591257.6
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Payment Reverse Credit",
+      "Partner_Count": 9,
+      "Partner_Amount": 53733,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Payment Reverse Debit",
+      "Partner_Count": 9,
+      "Partner_Amount": 53733,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Matched",
+      "Partner_Count": 264413,
+      "Partner_Amount": 135617376.70000002,
+      "BharatPe_Count": 264413,
+      "BharatPe_Amount": 135617376.7
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Payment Reverse Credit",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Payment Reverse Debit",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    }
+  ],
+  "bharatpe_digio": [
+    {
+      "Date": "2026-04-01",
+      "Status": "Matched",
+      "Partner_Count": 242,
+      "Partner_Amount": 254361,
+      "BharatPe_Count": 242,
+      "BharatPe_Amount": 254361
+    },
+    {
+      "Date": "2026-04-01",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Matched",
+      "Partner_Count": 551,
+      "Partner_Amount": 610298.36,
+      "BharatPe_Count": 557,
+      "BharatPe_Amount": 618875.3599999999
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-03",
+      "Status": "Matched",
+      "Partner_Count": 481,
+      "Partner_Amount": 457987.52999999997,
+      "BharatPe_Count": 475,
+      "BharatPe_Amount": 449410.5299999999
+    },
+    {
+      "Date": "2026-04-03",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Matched",
+      "Partner_Count": 358,
+      "Partner_Amount": 381822.81,
+      "BharatPe_Count": 358,
+      "BharatPe_Amount": 381822.82
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-05",
+      "Status": "Matched",
+      "Partner_Count": 395,
+      "Partner_Amount": 353367.0800000001,
+      "BharatPe_Count": 395,
+      "BharatPe_Amount": 353367.08
+    },
+    {
+      "Date": "2026-04-05",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Matched",
+      "Partner_Count": 324,
+      "Partner_Amount": 250698.21999999994,
+      "BharatPe_Count": 324,
+      "BharatPe_Amount": 250698.21999999997
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Matched",
+      "Partner_Count": 345,
+      "Partner_Amount": 281446.87,
+      "BharatPe_Count": 345,
+      "BharatPe_Amount": 281446.87
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Matched",
+      "Partner_Count": 327,
+      "Partner_Amount": 296905.84,
+      "BharatPe_Count": 327,
+      "BharatPe_Amount": 296905.84
+    },
+    {
+      "Date": "2026-04-08",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Matched",
+      "Partner_Count": 366,
+      "Partner_Amount": 327185.78,
+      "BharatPe_Count": 366,
+      "BharatPe_Amount": 327185.77999999997
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Matched",
+      "Partner_Count": 337,
+      "Partner_Amount": 300808.72,
+      "BharatPe_Count": 337,
+      "BharatPe_Amount": 300808.72
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-11",
+      "Status": "Matched",
+      "Partner_Count": 326,
+      "Partner_Amount": 256607.16999999998,
+      "BharatPe_Count": 326,
+      "BharatPe_Amount": 256607.17
+    },
+    {
+      "Date": "2026-04-11",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-12",
+      "Status": "Matched",
+      "Partner_Count": 323,
+      "Partner_Amount": 258326.72,
+      "BharatPe_Count": 323,
+      "BharatPe_Amount": 258326.72
+    },
+    {
+      "Date": "2026-04-12",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Matched",
+      "Partner_Count": 323,
+      "Partner_Amount": 268619.28,
+      "BharatPe_Count": 323,
+      "BharatPe_Amount": 268619.28
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Unmatched",
+      "Partner_Count": 0,
+      "Partner_Amount": 0,
+      "BharatPe_Count": 0,
+      "BharatPe_Amount": 0
+    }
+  ],
+  "paytm_main": [
+    {
+      "Date": "2026-04-02",
+      "Status": "Matched",
+      "PayU_Count": 44625,
+      "PayU_Amount": 22232354.48,
+      "Partner_Count": 44625,
+      "Partner_Amount": 22232354.479999997
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Matched",
+      "PayU_Count": 90560,
+      "PayU_Amount": 47524716.32,
+      "Partner_Count": 90560,
+      "Partner_Amount": 47524716.32
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 9,
+      "Partner_Amount": 6700
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Matched",
+      "PayU_Count": 92107,
+      "PayU_Amount": 45524157.31,
+      "Partner_Count": 92107,
+      "Partner_Amount": 45524157.309999995
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 20,
+      "Partner_Amount": 36536.270000000004
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Matched",
+      "PayU_Count": 46191,
+      "PayU_Amount": 23263635.340000007,
+      "Partner_Count": 46190,
+      "Partner_Amount": 23259849.339999996
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 9,
+      "Partner_Amount": 19313.690000000002
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Matched",
+      "PayU_Count": 91911,
+      "PayU_Amount": 47397824.51,
+      "Partner_Count": 91912,
+      "Partner_Amount": 47401610.51
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 697,
+      "Partner_Amount": 317622
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Matched",
+      "PayU_Count": 44385,
+      "PayU_Amount": 22653354.27000001,
+      "Partner_Count": 44387,
+      "Partner_Amount": 22656060.27
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 2406,
+      "Partner_Amount": 1124989
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Matched",
+      "PayU_Count": 132926,
+      "PayU_Amount": 65966303.64999996,
+      "Partner_Count": 137222,
+      "Partner_Amount": 68039037.44999996
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 4443,
+      "Partner_Amount": 2123689.88
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Matched",
+      "PayU_Count": 49015,
+      "PayU_Amount": 25201248.79,
+      "Partner_Count": 44717,
+      "Partner_Amount": 23125808.990000002
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 3025,
+      "Partner_Amount": 1409023.1
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    }
+  ],
+  "paytm_cashfree": [
+    {
+      "Date": "2026-04-04",
+      "Status": "Matched",
+      "PayU_Count": 809,
+      "PayU_Amount": 1374493.7699999998,
+      "Partner_Count": 816,
+      "Partner_Amount": 1381076.7699999998
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 4,
+      "Partner_Amount": 7338
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Matched",
+      "PayU_Count": 1723,
+      "PayU_Amount": 5461803.939999998,
+      "Partner_Count": 1717,
+      "Partner_Amount": 5455470.9399999995
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 1,
+      "Partner_Amount": 700
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Matched",
+      "PayU_Count": 1788,
+      "PayU_Amount": 2799672.1200000006,
+      "Partner_Count": 1787,
+      "Partner_Amount": 2799422.1200000006
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 4,
+      "Partner_Amount": 25534.27
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Matched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 1833,
+      "Partner_Amount": 4109636.8000000003
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 4,
+      "Partner_Amount": 15626.69
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Matched",
+      "PayU_Count": 1020,
+      "PayU_Amount": 2618855.8899999997,
+      "Partner_Count": 1019,
+      "Partner_Amount": 2617866.8899999997
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 2,
+      "Partner_Amount": 456
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Matched",
+      "PayU_Count": 992,
+      "PayU_Amount": 2126935.2400000007,
+      "Partner_Count": 992,
+      "Partner_Amount": 2126935.2399999998
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 3,
+      "Partner_Amount": 1624
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Matched",
+      "PayU_Count": 4827,
+      "PayU_Amount": 8757881.859999998,
+      "Partner_Count": 2995,
+      "Partner_Amount": 4649234.06
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 21,
+      "Partner_Amount": 22987.489999999998
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    }
+  ],
+  "paytm_digio": [
+    {
+      "Date": "2026-04-02",
+      "Status": "Matched",
+      "PayU_Count": 43816,
+      "PayU_Amount": 20857860.709999997,
+      "Partner_Count": 43816,
+      "Partner_Amount": 20857860.71
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 7,
+      "Partner_Amount": 6123
+    },
+    {
+      "Date": "2026-04-02",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Matched",
+      "PayU_Count": 44271,
+      "PayU_Amount": 20995477.16,
+      "Partner_Count": 44271,
+      "Partner_Amount": 20995477.16
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 1,
+      "Partner_Amount": 500
+    },
+    {
+      "Date": "2026-04-04",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Matched",
+      "PayU_Count": 89718,
+      "PayU_Amount": 42429127.32999998,
+      "Partner_Count": 89718,
+      "Partner_Amount": 42429127.33
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 17,
+      "Partner_Amount": 12694
+    },
+    {
+      "Date": "2026-04-06",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Matched",
+      "PayU_Count": 45167,
+      "PayU_Amount": 21362793.08,
+      "Partner_Count": 45169,
+      "Partner_Amount": 21362959.08
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 10,
+      "Partner_Amount": 6146
+    },
+    {
+      "Date": "2026-04-07",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Matched",
+      "PayU_Count": 45298,
+      "PayU_Amount": 21414349.490000006,
+      "Partner_Count": 45297,
+      "Partner_Amount": 21414347.49
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 8,
+      "Partner_Amount": 6238
+    },
+    {
+      "Date": "2026-04-09",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Matched",
+      "PayU_Count": 89952,
+      "PayU_Amount": 42519606.67000001,
+      "Partner_Count": 89951,
+      "Partner_Amount": 42519442.67
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 693,
+      "Partner_Amount": 315737
+    },
+    {
+      "Date": "2026-04-10",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Matched",
+      "PayU_Count": 132920,
+      "PayU_Amount": 62744010.56999999,
+      "Partner_Count": 132920,
+      "Partner_Amount": 62744010.57
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 5048,
+      "Partner_Amount": 2454598.39
+    },
+    {
+      "Date": "2026-04-13",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Matched",
+      "PayU_Count": 40404,
+      "PayU_Amount": 19099478.050000004,
+      "Partner_Count": 40404,
+      "Partner_Amount": 19099478.05
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Unmatched",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 6080,
+      "Partner_Amount": 2850504.8
+    },
+    {
+      "Date": "2026-04-14",
+      "Status": "Rejected",
+      "PayU_Count": 0,
+      "PayU_Amount": 0,
+      "Partner_Count": 0,
+      "Partner_Amount": 0
+    }
+  ],
+  "metadata": {
+    "min_date": "2026-04-01",
+    "max_date": "2026-04-14",
+    "total_records": 238
+  }
+}
